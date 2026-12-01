@@ -41,6 +41,8 @@ import {
   site_icarus,
   site_killingfloor2,
   site_ghost,
+  site_paperclip,
+  site_anythingllm,
   site_orbit,
 } from "../assets";
 
@@ -269,6 +271,9 @@ export const dedicatedSites = [
   },
   // Hosting for Ghost, a section of the apps hub. The prefix is the marketplace app name ("Ghost") lowercased; a name must be the prefix plus a timestamp, so ghostddns and ghostflux do not match.
   { id: "ghost", name: "Ghost", url: "https://runonflux.com/apps/ghost", banner: site_ghost, prefixes: ["ghost"] },
+  // Hosting for Paperclip and for AnythingLLM, sections of the apps hub. Same rule as Ghost: the prefix is the marketplace app name lowercased, followed by a timestamp.
+  { id: "paperclip", name: "Paperclip", url: "https://runonflux.com/apps/paperclip", banner: site_paperclip, prefixes: ["paperclip"] },
+  { id: "anythingllm", name: "AnythingLLM", url: "https://runonflux.com/apps/anythingllm", banner: site_anythingllm, prefixes: ["anythingllm"] },
   // By description, not by name: see ORBIT IS THE EXCEPTION above.
   { id: "orbit", name: "Orbit", url: "https://runonflux.com/apps/orbit", banner: site_orbit, prefixes: [], description: "Orbit deployment" },
 ];
