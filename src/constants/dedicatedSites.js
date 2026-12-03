@@ -40,6 +40,7 @@ import {
   site_theforest,
   site_icarus,
   site_killingfloor2,
+  site_foundry,
   site_ghost,
   site_paperclip,
   site_anythingllm,
@@ -268,6 +269,14 @@ export const dedicatedSites = [
     url: "https://runonflux.com/games/killing-floor-2",
     banner: site_killingfloor2,
     prefixes: ["killingfloor2"],
+  },
+  // The prefix is the marketplace app name ("Foundry") lowercased, then a timestamp; the section went live on 3 December 2026.
+  {
+    id: "foundry",
+    name: "FOUNDRY",
+    url: "https://runonflux.com/games/foundry",
+    banner: site_foundry,
+    prefixes: ["foundry"],
   },
   // Hosting for Ghost, a section of the apps hub. The prefix is the marketplace app name ("Ghost") lowercased; a name must be the prefix plus a timestamp, so ghostddns and ghostflux do not match.
   { id: "ghost", name: "Ghost", url: "https://runonflux.com/apps/ghost", banner: site_ghost, prefixes: ["ghost"] },

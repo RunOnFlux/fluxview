@@ -53,6 +53,7 @@ import site_scum from "./sites/scum.webp";
 import site_theforest from "./sites/the-forest.webp";
 import site_icarus from "./sites/icarus.webp";
 import site_killingfloor2 from "./sites/killing-floor-2.webp";
+import site_foundry from "./sites/foundry.webp";
 import site_ghost from "./sites/ghost.webp";
 import site_paperclip from "./sites/paperclip.webp";
 import site_anythingllm from "./sites/anythingllm.webp";
@@ -111,6 +112,7 @@ export {
   site_theforest,
   site_icarus,
   site_killingfloor2,
+  site_foundry,
   site_ghost,
   site_paperclip,
   site_anythingllm,
