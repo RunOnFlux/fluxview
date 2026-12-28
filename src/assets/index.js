@@ -56,6 +56,7 @@ import site_killingfloor2 from "./sites/killing-floor-2.webp";
 import site_foundry from "./sites/foundry.webp";
 import site_barotrauma from "./sites/barotrauma.webp";
 import site_uptimekuma from "./sites/uptime-kuma.webp";
+import site_teamspeak from "./sites/teamspeak.webp";
 import site_ghost from "./sites/ghost.webp";
 import site_paperclip from "./sites/paperclip.webp";
 import site_anythingllm from "./sites/anythingllm.webp";
@@ -117,6 +118,7 @@ export {
   site_foundry,
   site_barotrauma,
   site_uptimekuma,
+  site_teamspeak,
   site_ghost,
   site_paperclip,
   site_anythingllm,

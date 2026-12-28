@@ -43,6 +43,7 @@ import {
   site_foundry,
   site_barotrauma,
   site_uptimekuma,
+  site_teamspeak,
   site_ghost,
   site_paperclip,
   site_anythingllm,
@@ -290,6 +291,8 @@ export const dedicatedSites = [
   },
   // Hosting for Uptime Kuma, a section of the apps hub. Two prefixes: the Kuma app, and the probe apps bought for it.
   { id: "uptime-kuma", name: "Uptime Kuma", url: "https://runonflux.com/apps/uptime-kuma", banner: site_uptimekuma, prefixes: ["uptimekuma", "uptimekumaprobe"] },
+  // Hosting for TeamSpeak 6, a section of the apps hub. Marketplace apps are named teamspeak6<timestamp>.
+  { id: "teamspeak", name: "TeamSpeak 6", url: "https://runonflux.com/apps/teamspeak", banner: site_teamspeak, prefixes: ["teamspeak6"] },
   // Hosting for Ghost, a section of the apps hub. The prefix is the marketplace app name ("Ghost") lowercased; a name must be the prefix plus a timestamp, so ghostddns and ghostflux do not match.
   { id: "ghost", name: "Ghost", url: "https://runonflux.com/apps/ghost", banner: site_ghost, prefixes: ["ghost"] },
   // Hosting for Paperclip and for AnythingLLM, sections of the apps hub. Same rule as Ghost: the prefix is the marketplace app name lowercased, followed by a timestamp.
